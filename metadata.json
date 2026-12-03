@@ -1,0 +1,6 @@
+{
+  "name": "SOCIALMATE",
+  "description": "Your Social Life, Your Time, Your Control — an AI-powered personal social assistant for multi-platform messages, friend intelligence, memory, daily reports, and learning habits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
